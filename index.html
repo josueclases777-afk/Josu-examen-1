@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Departamentos de Bolivia</title>
+    <style>
+        /* ESTILOS CSS */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+        }
+
+        header {
+            background-color: #007934; /* Verde Bolivia */
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+
+        nav {
+            background-color: #fce300; /* Amarillo Bolivia */
+            position: sticky;
+            top: 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            z-index: 1000;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #da291c; /* Rojo Bolivia */
+            font-weight: bold;
+            padding: 8px 15px;
+            margin: 5px;
+            background: white;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 900px;
+            margin: 20px auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #007934;
+            border-bottom: 3px solid #da291c;
+            display: inline-block;
+        }
+
+        .img-container {
+            width: 100%;
+            height: 300px;
+            overflow: hidden;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .img-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #333;
+            color: white;
+            margin-top: 50px;
+        }
+
+        /* Efecto de suavizado al navegar */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>GUÍA TURÍSTICA DE BOLIVIA</h1>
+    <p>Selecciona un departamento para ver su información</p>
+</header>
+
+<nav>
+    <a href="#lapaz">La Paz</a>
+    <a href="#santacruz">Santa Cruz</a>
+    <a href="#cochabamba">Cochabamba</a>
+    <a href="#oruro">Oruro</a>
+    <a href="#potosi">Potosí</a>
+    <a href="#chuquisaca">Chuquisaca</a>
+    <a href="#tarija">Tarija</a>
+    <a href="#beni">Beni</a>
+    <a href="#pando">Pando</a>
+</nav>
+
+<section id="lapaz">
+    <h2>La Paz</h2>
+    <div class="img-container">
+        <img src="https://images.unsplash.com/photo-1588055312366-96353383a73c?q=80&w=800" alt="La Paz">
+    </div>
+    <p><strong>Capital:</strong> Nuestra Señora de La Paz. Ciudad sede de gobierno, famosa por su teleférico y el majestuoso Illimani. Es el centro cultural y político del país.</p>
+</section>
+
+<section id="santacruz">
+    <h2>Santa Cruz</h2>
+    <div class="img-container">
+        <img src="https://images.unsplash.com/photo-1596438415112-921473919e91?q=80&w=800" alt="Santa Cruz">
+    </div>
+    <p><strong>Capital:</strong> Santa Cruz de la Sierra. El motor económico de Bolivia. Tierra de llanos, calor tropical y una biodiversidad impresionante en sus parques nacionales.</p>
+</section>
+
+<section id="cochabamba">
+    <h2>Cochabamba</h2>
+    <div class="img-container">
+        <img src="https://images.unsplash.com/photo-1621255866170-f191b790409a?q=80&w=800" alt="Cochabamba">
+    </div>
+    <p><strong>Capital:</strong> Cochabamba. Conocida como la "Capital Gastronómica de Bolivia". Ubicada en un valle fértil, es famosa por el Cristo de la Concordia.</p>
+</section>
+
+<section id="oruro">
+    <h2>Oruro</h2>
+    <div class="img-container">
+        <img src="https://images.wikimedia.org/wikipedia/commons/thumb/c/c9/Monumento_a_la_Virgen_del_Socav%C3%B3n.jpg/800px-Monumento_a_la_Virgen_del_Socav%C3%B3n.jpg" alt="Oruro">
+    </div>
+    <p><strong>Capital:</strong> Oruro. Capital del Folklore Boliviano. Sede del majestuoso Carnaval de Oruro, declarado Obra Maestra del Patrimonio Oral e Intangible de la Humanidad.</p>
+</section>
+
+<section id="potosi">
+    <h2>Potosí</h2>
+    <div class="img-container">
+        <img src="https://images.unsplash.com/photo-1594411130099-277e90c42702?q=80&w=800" alt="Potosí">
+    </div>
+    <p><strong>Capital:</strong> Potosí. Ciudad histórica marcada por el Cerro Rico y la Casa de la Moneda. También alberga el Salar de Uyuni, el desierto de sal más grande del mundo.</p>
+</section>
+
+<section id="chuquisaca">
+    <h2>Chuquisaca</h2>
+    <div class="img-container">
+        <img src="https://images.unsplash.com/photo-1518391846015-55a9cc003b25?q=80&w=800" alt="Sucre">
+    </div>
+    <p><strong>Capital:</strong> Sucre. La capital constitucional de Bolivia. Conocida como la "Ciudad Blanca" por su impecable arquitectura colonial.</p>
+</section>
+
+<section id="tarija">
+    <h2>Tarija</h2>
+    <div class="img-container">
+        <img src="https://images.wikimedia.org/wikipedia/commons/thumb/b/be/Casa_Dorada_de_Tarija.JPG/800px-Casa_Dorada_de_Tarija.JPG" alt="Tarija">
+    </div>
+    <p><strong>Capital:</strong> Tarija. La "Andalucía Boliviana". Famosa por sus viñedos, su clima templado, sus ríos y el carácter alegre de su gente.</p>
+</section>
+
+<section id="beni">
+    <h2>Beni</h2>
+    <div class="img-container">
+        <img src="https://images.wikimedia.org/wikipedia/commons/thumb/6/6f/Laguna_Suarez.JPG/800px-Laguna_Suarez.JPG" alt="Beni">
+    </div>
+    <p><strong>Capital:</strong> Trinidad. Corazón de la Amazonía boliviana. Tierra de vastas llanuras inundadizas, grandes ríos y una ganadería poderosa.</p>
+</section>
+
+<section id="pando">
+    <h2>Pando</h2>
+    <div class="img-container">
+        <img src="https://images.wikimedia.org/wikipedia/commons/thumb/e/e0/Cobija_Pando_Bolivia.JPG/800px-Cobija_Pando_Bolivia.JPG" alt="Pando">
+    </div>
+    <p><strong>Capital:</strong> Cobija. El departamento más joven de Bolivia. Es una región selvática rica en recursos naturales como la castaña y la goma.</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 - Mi Web de Bolivia</p>
+</footer>
+
+</body>
+  </html>
+  
